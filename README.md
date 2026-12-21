@@ -1,24 +1,46 @@
 <div align="center">
 
-[![yashtomar001's GitCity Header](https://natrajx.in)](https://gitcity.natrajx.in)
+<!-- Header Banner -->
+<img src="https://vercel.app" width="100%" />
 
-### The city I built this year
+<!-- Tech Stack Badges -->
+<p>
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
 
-[![yashtomar001's GitCity](https://gitcity.natrajx.in/Yashtomar001/heatmap)]
+### 🏙️ The City I Built This Year
+
+<a href="https://natrajx.in">
+  <img src="https://natrajx.in" alt="yashtomar001's GitCity Skyline" width="100%" />
+</a>
 
 *Keep building in a city that never stops contributing.*
 
-### Population
+---
 
-[![yashtomar001's Profile Signal](https://natrajx.in)](https://gitcity.natrajx.in)
+### 📊 Profile Signal
 
-### Landmarks
+<p>
+  <img src="https://vercel.app" height="165" />
+  <img src="https://herokuapp.com" height="165" />
+</p>
 
-[![yashtomar001's Landmarks](https://natrajx.in)](https://gitcity.natrajx.in)
+### 🏆 Top Languages
 
-### Visit
+<p>
+  <img src="https://vercel.app" />
+</p>
 
-[![Visit yashtomar001](https://natrajx.in)](https://github.com)
+---
+
+### 📌 Featured Landmarks
+* 🐍 **[Python-Daily](https://github.com)** — Daily Python coding challenges and scripts.
+* ✅ **[TO-DO-List-In-Python](https://github.com)** — Task management application built in Python.
+* 🌐 **[Web_Dev_202_Capstone](https://github.com)** — Full-stack web development capstone project.
+* 🤖 **[AI-expense-tracker](https://github.com)** — Smart expense tracking powered by AI.
 
 </div>
 
