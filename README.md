@@ -4,7 +4,7 @@
 
 ### The city I built this year
 
-[![yashtomar001's GitCity](https://natrajx.in)](https://gitcity.natrajx.in)
+[![yashtomar001's GitCity](https://gitcity.natrajx.in/Yashtomar001/heatmap)]
 
 *Keep building in a city that never stops contributing.*
 
