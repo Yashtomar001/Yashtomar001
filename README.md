@@ -1,7 +1,6 @@
 <picture>
- <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=yashtomar001&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F237174313%3Fv%3D4" alt="yashtomar001 hero visual" />
-</p>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=yashtomar001&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=yashtomar001&mode=dark&v=2026-11-11" width="100%" alt="yashtomar001's repositories as a metro map, one line per language" />
 </picture>
 
 <sub>Every line is a language I write; every stop is one of my projects.</sub>
