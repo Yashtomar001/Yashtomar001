@@ -17,11 +17,11 @@ jobs:
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
+          USERNAME: ${{ github.Yashtomar001 }}
       - name: Commit 3D graph
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.email "github-actions[bot]@https://github.com/Yashtomar001.com"
           git add profile-3d-contrib/
           git commit -m "Update 3D contribution graph" || echo "No changes"
           git push
@@ -34,7 +34,7 @@ jobs:
       # 🐍 Snake eating contributions
       - uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: ${{ github.Yashtomar001 }}
           outputs: |
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
       - name: Push snake to output branch
